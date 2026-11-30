@@ -260,23 +260,26 @@ const response = await client.chat.completions.create({
                         initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.45, delay: 0.08, ease: EASE_OUT_EXPO }}
-                        className="text-5xl md:text-7xl font-bold tracking-tight mb-6"
+                        className="text-4xl sm:text-5xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 flex flex-wrap items-baseline justify-center gap-x-2 md:gap-x-3"
                     >
-                        The AI Control Plane <br className="hidden md:block" /> for{' '}
-                        <span className="inline-block overflow-hidden align-bottom h-[1.15em]">
-                            <AnimatePresence mode="wait" initial={false}>
-                                <motion.span
-                                    key={suffixes[suffixIndex]}
-                                    initial={{ opacity: 0, y: '45%' }}
-                                    animate={{ opacity: 1, y: '0%' }}
-                                    exit={{ opacity: 0, y: '-45%' }}
-                                    transition={{ duration: 0.32, ease: [0.22, 1, 0.36, 1] }}
-                                    className="inline-block text-[#CBFF2E]"
-                                    style={{ WebkitTextFillColor: '#CBFF2E' }}
-                                >
-                                    {suffixes[suffixIndex]}
-                                </motion.span>
-                            </AnimatePresence>
+                        <span className="whitespace-nowrap">The AI Control Plane</span>
+                        <span className="inline-flex items-baseline whitespace-nowrap">
+                            <span>for&nbsp;</span>
+                            <span className="relative inline-flex items-baseline overflow-hidden h-[1.25em]" style={{ verticalAlign: 'baseline' }}>
+                                <AnimatePresence mode="popLayout" initial={false}>
+                                    <motion.span
+                                        key={suffixes[suffixIndex]}
+                                        initial={{ opacity: 0, y: '65%', filter: 'blur(3px)' }}
+                                        animate={{ opacity: 1, y: '0%', filter: 'blur(0px)' }}
+                                        exit={{ opacity: 0, y: '-65%', filter: 'blur(3px)' }}
+                                        transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+                                        className="inline-block text-[#CBFF2E] select-none"
+                                        style={{ WebkitTextFillColor: '#CBFF2E' }}
+                                    >
+                                        {suffixes[suffixIndex]}
+                                    </motion.span>
+                                </AnimatePresence>
+                            </span>
                         </span>
                     </motion.h1>
 
