@@ -1,6 +1,6 @@
 # 📊 FlowOps HQ — Live Project State & Handover
 
-**Timestamp**: 2026-11-29T19:55:00+05:30  
+**Timestamp**: 2026-11-30T14:20:00+05:30  
 **Repository**: `FlowOps-HQ` (Workspace: `flowops_hq`)  
 **Architecture**: Universal AI Gateway, Two-Tier Cache (L1 Redis + L2 pgvector), Resilient Failover, Heuristic Router, Universal SSE Streaming, FlowOps Prompt Compression.
 
@@ -27,9 +27,9 @@ The full engineering MVP, all 5 standout features, stress testing suite (60/60 p
 ## 3. Currently Broken or Pending
 * **Broken**: Nothing. All unit checks, build steps, and evals pass with 0 errors.
 * **Pending User Action**:
-  1. Connecting GitHub repo to Render for backend web service, Redis, and PostgreSQL hosting.
-  2. Connecting GitHub repo to Vercel for frontend static hosting.
-  3. Running `git push` to GitHub remote (strictly awaiting user's explicit command).
+  1. Connecting GitHub repo (`aaryan-paliwal/FlowOps-HQ`) to Render for backend web service, Redis, and PostgreSQL hosting via Blueprint (`render.yaml`).
+  2. Connecting GitHub repo (`frontend/` folder) to Vercel for frontend static hosting.
+  3. Adding live Vercel URL to portfolio and resume header.
 
 ---
 
