@@ -30,16 +30,26 @@ function PageLoader() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: 0.2 }}
-      className="min-h-screen bg-[#060507] text-white flex flex-col items-center justify-center gap-4"
+      transition={{ duration: 0.35, ease: EASE_OUT_EXPO }}
+      className="min-h-screen bg-[#060507] text-white flex flex-col items-center justify-center gap-4 select-none pointer-events-none"
     >
-      <div className="relative h-11 w-11 flex items-center justify-center">
-        <div className="absolute inset-0 rounded-full border-2 border-red-900/30 border-t-[#CBFF2E] animate-spin" />
-        <div
-          className="h-6 w-6 rounded-full border-2 border-white/5 border-b-red-500 animate-spin"
-          style={{ animationDirection: 'reverse', animationDuration: '0.85s' }}
+      <div className="relative h-12 w-12 flex items-center justify-center">
+        {/* Soft breathing radial ambient glow */}
+        <div className="absolute inset-[-10px] rounded-full bg-[#CBFF2E]/10 blur-xl animate-pulse" />
+        {/* Outer continuous smooth spinner */}
+        <motion.div
+          animate={{ rotate: 360 }}
+          transition={{ duration: 1.15, repeat: Infinity, ease: 'linear' }}
+          className="absolute inset-0 rounded-full border-[1.5px] border-zinc-800/80 border-t-[#CBFF2E] shadow-[0_0_12px_rgba(203,255,46,0.25)]"
         />
-        <span className="h-1.5 w-1.5 rounded-full bg-[#CBFF2E] shadow-[0_0_8px_#CBFF2E]" />
+        {/* Inner reverse spinner */}
+        <motion.div
+          animate={{ rotate: -360 }}
+          transition={{ duration: 0.85, repeat: Infinity, ease: 'linear' }}
+          className="h-6 w-6 rounded-full border-[1.5px] border-zinc-900 border-b-red-500/70"
+        />
+        {/* Central beacon core */}
+        <span className="h-2 w-2 rounded-full bg-[#CBFF2E] shadow-[0_0_10px_#CBFF2E]" />
       </div>
     </motion.div>
   );

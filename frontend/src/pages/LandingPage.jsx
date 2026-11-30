@@ -247,9 +247,9 @@ const response = await client.chat.completions.create({
             <section className="relative pt-32 pb-20 overflow-hidden hero-gradient z-10" data-purpose="hero-section">
                 <div className="max-w-7xl mx-auto px-4 text-center">
                     <motion.h1
-                        initial={{ opacity: 0, y: 16 }}
+                        initial={{ opacity: 0, y: 18 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.45, delay: 0.04, ease: EASE_OUT_EXPO }}
+                        transition={{ duration: 0.6, delay: 0.05, ease: EASE_OUT_EXPO }}
                         className="text-5xl md:text-7xl font-bold tracking-tight mb-6"
                     >
                         The AI Control Plane <br className="hidden md:block" />{' '}
@@ -259,12 +259,22 @@ const response = await client.chat.completions.create({
                                 <AnimatePresence mode="wait" initial={false}>
                                     <motion.span
                                         key={suffixes[suffixIndex]}
-                                        initial={{ opacity: 0, y: '40%' }}
+                                        initial={{ opacity: 0, y: '100%' }}
                                         animate={{ opacity: 1, y: '0%' }}
-                                        exit={{ opacity: 0, y: '-40%' }}
-                                        transition={{ duration: 0.45, ease: EASE_OUT_EXPO }}
+                                        exit={{
+                                            opacity: 0,
+                                            y: '-100%',
+                                            transition: { duration: 0.22, ease: [0.4, 0, 0.9, 1] },
+                                        }}
+                                        transition={{ duration: 0.38, ease: EASE_OUT_EXPO }}
                                         className="inline-block text-[#CBFF2E] self-baseline whitespace-nowrap"
-                                        style={{ WebkitTextFillColor: '#CBFF2E' }}
+                                        style={{
+                                            color: '#CBFF2E',
+                                            WebkitTextFillColor: '#CBFF2E',
+                                            background: 'none',
+                                            WebkitBackgroundClip: 'border-box',
+                                            backgroundClip: 'border-box',
+                                        }}
                                     >
                                         {suffixes[suffixIndex]}
                                     </motion.span>
@@ -274,18 +284,18 @@ const response = await client.chat.completions.create({
                     </motion.h1>
 
                     <motion.p
-                        initial={{ opacity: 0, y: 14 }}
+                        initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.4, delay: 0.16, ease: EASE_OUT_EXPO }}
+                        transition={{ duration: 0.55, delay: 0.14, ease: EASE_OUT_EXPO }}
                         className="text-lg md:text-xl text-zinc-400 max-w-2xl mx-auto mb-10"
                     >
                         Route prompts, manage API keys, cache semantic queries, and cut token costs in real-time with FlowOps HQ&apos;s low-latency gateway.
                     </motion.p>
 
                     <motion.div
-                        initial={{ opacity: 0, y: 14 }}
+                        initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.4, delay: 0.24, ease: EASE_OUT_EXPO }}
+                        transition={{ duration: 0.55, delay: 0.22, ease: EASE_OUT_EXPO }}
                         className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-20"
                     >
                         <motion.div whileHover={{ scale: 1.03, y: -1 }} whileTap={{ scale: 0.97 }} className="w-full sm:w-auto">

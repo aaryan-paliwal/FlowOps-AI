@@ -34,7 +34,8 @@ The full engineering MVP, all 5 standout features, stress testing suite (60/60 p
 ---
 
 ## 4. Key Files Changed
-* `frontend/src/pages/LandingPage.jsx`: Removed static synthetic announcement pill (`v2.4.0 Now Live...`) for a high-confidence, clean Resend/Stripe-tier hero aesthetic; ensured exact 0.00px baseline alignment and smooth `EASE_OUT_EXPO` transitions on rotating laser-lime suffix (`#CBFF2E`).
+* `frontend/src/pages/LandingPage.jsx`: Precision mechanical ticker roll animation (`0.22s` rollOut exit, `0.38s` EASE_OUT_EXPO glide in) with explicit background and text-fill overrides to prevent gradient ghosting, plus smoothed hero entrance cascade (`0.6s`).
+* `frontend/src/App.jsx`: GPU-accelerated dual-ring kinetic `PageLoader` with continuous linear rotation, soft breathing radial halo, and glowing core pulse.
 * `docs/architecture.png`: Visual system architecture infographic diagram replacing text flowcharts.
 * `README.md`: Streamlined, crisp recruiter-friendly overview with fresh UI screenshots.
 * `frontend/src/ui/RecruiterFeatureShowcase.jsx`: Interactive 1-click recruiter feature demonstration panel.
