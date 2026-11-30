@@ -1,6 +1,6 @@
 # 📊 FlowOps HQ — Live Project State & Handover
 
-**Timestamp**: 2026-11-30T14:20:00+05:30  
+**Timestamp**: 2026-11-30T14:42:00+05:30  
 **Repository**: `FlowOps-HQ` (Workspace: `flowops_hq`)  
 **Architecture**: Universal AI Gateway, Two-Tier Cache (L1 Redis + L2 pgvector), Resilient Failover, Heuristic Router, Universal SSE Streaming, FlowOps Prompt Compression.
 
@@ -34,6 +34,8 @@ The full engineering MVP, all 5 standout features, stress testing suite (60/60 p
 ---
 
 ## 4. Key Files Changed
+* `docs/architecture.png`: Visual system architecture infographic diagram replacing text flowcharts.
+* `README.md`: Streamlined, crisp recruiter-friendly overview with fresh UI screenshots.
 * `frontend/src/ui/RecruiterFeatureShowcase.jsx`: Interactive 1-click recruiter feature demonstration panel.
 * `frontend/src/pages/AIGatewaysPage.jsx`: Mount point for the Recruiter Feature Showcase.
 * `frontend/src/ui/Sidebar.jsx`: Cleaned navigation hierarchy, removed dummy links, disabled paywalls.
