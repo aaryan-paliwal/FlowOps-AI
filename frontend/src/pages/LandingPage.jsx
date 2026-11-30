@@ -246,20 +246,10 @@ const response = await client.chat.completions.create({
             {/* BEGIN: Hero Section */}
             <section className="relative pt-32 pb-20 overflow-hidden hero-gradient z-10" data-purpose="hero-section">
                 <div className="max-w-7xl mx-auto px-4 text-center">
-                    <motion.div
-                        initial={{ opacity: 0, y: -10, scale: 0.96 }}
-                        animate={{ opacity: 1, y: 0, scale: 1 }}
-                        transition={{ duration: 0.36, ease: EASE_OUT_EXPO }}
-                        className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-zinc-900/90 border border-red-900/40 text-xs font-mono text-zinc-300 mb-8 shadow-[0_0_20px_rgba(153,27,27,0.2)]"
-                    >
-                        <RadarBeacon tone="lime" size="sm" />
-                        <span>v2.4.0 Now Live: Enhanced Edge Caching</span>
-                    </motion.div>
-
                     <motion.h1
                         initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
-                        transition={{ duration: 0.45, delay: 0.08, ease: EASE_OUT_EXPO }}
+                        transition={{ duration: 0.45, delay: 0.04, ease: EASE_OUT_EXPO }}
                         className="text-5xl md:text-7xl font-bold tracking-tight mb-6"
                     >
                         The AI Control Plane <br className="hidden md:block" />{' '}
