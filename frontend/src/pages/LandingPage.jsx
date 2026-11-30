@@ -260,20 +260,20 @@ const response = await client.chat.completions.create({
                         initial={{ opacity: 0, y: 16 }}
                         animate={{ opacity: 1, y: 0 }}
                         transition={{ duration: 0.45, delay: 0.08, ease: EASE_OUT_EXPO }}
-                        className="text-4xl sm:text-5xl md:text-5xl lg:text-6xl font-bold tracking-tight mb-6 flex flex-wrap items-baseline justify-center gap-x-2 md:gap-x-3"
+                        className="text-5xl md:text-7xl font-bold tracking-tight mb-6"
                     >
-                        <span className="whitespace-nowrap">The AI Control Plane</span>
+                        The AI Control Plane <br className="hidden md:block" />{' '}
                         <span className="inline-flex items-baseline whitespace-nowrap">
                             <span>for&nbsp;</span>
-                            <span className="relative inline-flex items-baseline overflow-hidden h-[1.25em]" style={{ verticalAlign: 'baseline' }}>
-                                <AnimatePresence mode="popLayout" initial={false}>
+                            <span className="relative inline-flex overflow-hidden h-[1.18em] align-baseline">
+                                <AnimatePresence mode="wait" initial={false}>
                                     <motion.span
                                         key={suffixes[suffixIndex]}
-                                        initial={{ opacity: 0, y: '65%', filter: 'blur(3px)' }}
-                                        animate={{ opacity: 1, y: '0%', filter: 'blur(0px)' }}
-                                        exit={{ opacity: 0, y: '-65%', filter: 'blur(3px)' }}
-                                        transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-                                        className="inline-block text-[#CBFF2E] select-none"
+                                        initial={{ opacity: 0, y: '40%' }}
+                                        animate={{ opacity: 1, y: '0%' }}
+                                        exit={{ opacity: 0, y: '-40%' }}
+                                        transition={{ duration: 0.45, ease: EASE_OUT_EXPO }}
+                                        className="inline-block text-[#CBFF2E] self-baseline whitespace-nowrap"
                                         style={{ WebkitTextFillColor: '#CBFF2E' }}
                                     >
                                         {suffixes[suffixIndex]}

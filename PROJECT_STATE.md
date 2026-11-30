@@ -34,6 +34,7 @@ The full engineering MVP, all 5 standout features, stress testing suite (60/60 p
 ---
 
 ## 4. Key Files Changed
+* `frontend/src/pages/LandingPage.jsx`: Hero headline typographic baseline alignment between `"for "` and rotating laser-lime suffix (`#CBFF2E`), wrapped in `inline-flex items-baseline whitespace-nowrap` with smooth `EASE_OUT_EXPO` transitions (0.00px diff verified in headless Chrome Playwright).
 * `docs/architecture.png`: Visual system architecture infographic diagram replacing text flowcharts.
 * `README.md`: Streamlined, crisp recruiter-friendly overview with fresh UI screenshots.
 * `frontend/src/ui/RecruiterFeatureShowcase.jsx`: Interactive 1-click recruiter feature demonstration panel.
